@@ -1,6 +1,6 @@
 # Portfolio definition of done
 
-Local QEL-7 evaluation on **2026-11-22**, starting at `a18f6d6517235f5a89e8717f11ceb94165e51913`. The table preserves that evaluation. The subsequent QEL-7 hosted acceptance is recorded below. QEL-8 and its QEL-8R corrections are pending independent acceptance and publication.
+Local QEL-7 evaluation on **2026-11-22**, starting at `a18f6d6517235f5a89e8717f11ceb94165e51913`. The table preserves that evaluation. The subsequent QEL-7 hosted acceptance is recorded below. As of 2026-12-01, the QEL-8 presentation and QEL-8R corrections were visible on public `main` at `7c5e7d46b712a7f52c4fc0e55b5d87d2475cff13`. Formal independent acceptance and owner publication authorization for QEL-8/QEL-8R are recorded as `UNKNOWN`. [Public baseline B evidence](../evidence/README.md#public-baseline-b)
 
 | # | Criterion | Status | Evidence and verification | Outstanding condition |
 | --- | --- | --- | --- | --- |

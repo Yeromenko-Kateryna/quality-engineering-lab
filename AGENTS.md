@@ -2,7 +2,7 @@
 
 ## Purpose and current gate
 
-This repository demonstrates non-functional quality engineering (performance, accessibility, narrow security baseline), not another generic UI/API/DB test framework. The accepted architecture is **v0.2**. **QEL-1 through QEL-7 are accepted**, including final QEL-7 hosted verification. The **QEL-8** portfolio presentation, including QEL-8R, is pending independent acceptance and publication.
+This repository demonstrates non-functional quality engineering (performance, accessibility, narrow security baseline), not another generic UI/API/DB test framework. The accepted architecture is **v0.2**. **QEL-1 through QEL-7 are accepted**, including final QEL-7 hosted verification. As of 2026-12-01, the QEL-8 presentation and QEL-8R corrections were visible on public `main` at `7c5e7d46b712a7f52c4fc0e55b5d87d2475cff13`. Formal independent acceptance and owner publication authorization for QEL-8/QEL-8R are recorded as `UNKNOWN`.
 
 ## Read first (targeted)
 
