@@ -153,12 +153,12 @@ This is a non-executable code-and-evidence case study. Historical CI and local o
 - **Reproducibility:** the SUT image tag `node:24.15.0-bookworm-slim` is not digest-pinned; lockfiles and other tool pins do not establish bit-identical environments. No fresh standalone demo is admitted here.
 - **Provenance:** QEL-1 through QEL-7 are accepted; formal independent acceptance and owner publication authorization for the historical QEL-8/QEL-8R remain `UNKNOWN`. The later documentation remediation at [C — b6d98fe](https://github.com/Yeromenko-Kateryna/quality-engineering-lab/commit/b6d98fec81a84c8e4cf88824c3d957e8cc072ecf) was accepted as documentation-only; CI/runtime were NOT_RUN for that delta. This presentation does not establish a formal release or overall application readiness.
 
-<details>
-<summary><strong>Technical controls, historical verification and original documentation</strong></summary>
-
 ### Quickstart
 
 **Historical reference only — do not execute.** The full [original Quickstart at C](https://github.com/Yeromenko-Kateryna/quality-engineering-lab/blob/b6d98fec81a84c8e4cf88824c3d957e8cc072ecf/README.md#quickstart) preserves the actual PowerShell blocks, prerequisites and teardown contract. Its historical QEL-7 local execution does not authorize or verify a fresh run. The [local checks guide](./docs/local-checks.md) is likewise reference material, not execution authority.
+
+<details>
+<summary><strong>Technical controls, historical verification and original documentation</strong></summary>
 
 ### Actual Execution Evidence
 
