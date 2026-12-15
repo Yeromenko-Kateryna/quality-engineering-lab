@@ -76,6 +76,8 @@ Required outcomes, scoped cleanup evidence, validated receipts and successful ar
 
 **Historical evidence — not a fresh run of this documentation revision.**
 
+**Evidence access note (15 December 2026):** In authenticated browser checks after repository Actions disablement, the three historical run-summary pages displayed “Page not found”. The corresponding direct job pages remained accessible during those checks: [Baseline B](https://github.com/Yeromenko-Kateryna/quality-engineering-lab/actions/runs/45071153324/job/137358156867), [QEL-7](https://github.com/Yeromenko-Kateryna/quality-engineering-lab/actions/runs/45065795581/job/137341527613), and [earlier hosted baseline](https://github.com/Yeromenko-Kateryna/quality-engineering-lab/actions/runs/45060111440/job/137323912870). Authenticated REST run and job metadata remained available. Artifact unavailability was observed before disablement, and full log availability remains unverified. All results remain specific to their historical execution revisions.
+
 #### Hosted public baseline B
 
 On 22 November 2026, [run 45071153324](https://github.com/Yeromenko-Kateryna/quality-engineering-lab/actions/runs/45071153324), attempt 1, completed successfully on a push to `main` at [7c5e7d4](https://github.com/Yeromenko-Kateryna/quality-engineering-lab/commit/7c5e7d46b712a7f52c4fc0e55b5d87d2475cff13). [Job 137358156867](https://github.com/Yeromenko-Kateryna/quality-engineering-lab/actions/runs/45071153324/job/137358156867) recorded a successful strict CI-G01 final gate.
